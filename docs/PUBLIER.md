@@ -4,24 +4,24 @@ Toutes les commandes se lancent dans le dossier du projet.
 
 ## 1. Créer l'éditeur (une seule fois)
 1. Ouvrir <https://marketplace.visualstudio.com/manage> et se connecter avec un compte Microsoft.
-2. **Create publisher**. Choisir un **ID** (définitif, unique) et le nom affiché : `erdem`.
-3. Noter l'ID. Si `erdem` est pris, en choisir un autre.
+2. **Create publisher**. **ID** (définitif) : `erdemm1020`. Nom affiché : `erdem`.
+3. Si l'ID est pris, en choisir un autre et relancer `scripts/configure.py` avec celui-ci.
 
 ## 2. Mettre le code en ligne sur GitHub (recommandé)
 Nécessaire pour afficher les captures d'écran sur la page de l'extension.
 1. Créer un dépôt **public** vide sur <https://github.com/new>, nommé `retro-2000`.
 2. Dans le terminal :
 
-       python3 scripts/configure.py ID-EDITEUR https://github.com/COMPTE/retro-2000
+       python3 scripts/configure.py erdemm1020 https://github.com/erdemm1020/retro-2000
        git init -b main
        git add .
        git commit -m "Retro 2000 1.0.0"
-       git remote add origin https://github.com/COMPTE/retro-2000.git
+       git remote add origin https://github.com/erdemm1020/retro-2000.git
        git push -u origin main
 
 Avant le commit, vérifier avec `git config user.email` l'adresse qui sera visible publiquement.
 
-Sans GitHub : `python3 scripts/configure.py ID-EDITEUR`.
+Sans GitHub : `python3 scripts/configure.py erdemm1020`.
 
 ## 3. Fabriquer le paquet
 
@@ -33,7 +33,7 @@ Sans GitHub : `python3 scripts/configure.py ID-EDITEUR`.
 3. Déposer `retro-2000-1.0.0.vsix`.
 4. Attendre la fin de la vérification (quelques minutes).
 
-La page sera : `https://marketplace.visualstudio.com/items?itemName=ID-EDITEUR.retro-2000`
+La page sera : `https://marketplace.visualstudio.com/items?itemName=erdemm1020.retro-2000`
 
 ## 5. Mettre à jour
 Augmenter `version` dans `package.json`, compléter `CHANGELOG.md`, refaire l'étape 3,
