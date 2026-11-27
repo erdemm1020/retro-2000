@@ -1,0 +1,6 @@
+{
+  "description": "Early-2000s desktop look: light color theme, pixel file icons, sounds and optional classic 3D bevels.",
+  "command.enable": "Enable Classic Look (3D bevels)",
+  "command.disable": "Disable Classic Look (restore my settings)",
+  "setting.sounds": "Play sounds at startup and when a task ends (only with the Retro 2000 color theme)."
+}

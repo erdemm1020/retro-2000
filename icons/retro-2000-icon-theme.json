@@ -1,0 +1,177 @@
+{
+  "iconDefinitions": {
+    "file": {
+      "iconPath": "./file.svg"
+    },
+    "text": {
+      "iconPath": "./text.svg"
+    },
+    "folder": {
+      "iconPath": "./folder.svg"
+    },
+    "folder-open": {
+      "iconPath": "./folder-open.svg"
+    },
+    "computer": {
+      "iconPath": "./computer.svg"
+    },
+    "js": {
+      "iconPath": "./js.svg"
+    },
+    "ts": {
+      "iconPath": "./ts.svg"
+    },
+    "py": {
+      "iconPath": "./py.svg"
+    },
+    "c": {
+      "iconPath": "./c.svg"
+    },
+    "md": {
+      "iconPath": "./md.svg"
+    },
+    "vue": {
+      "iconPath": "./vue.svg"
+    },
+    "rs": {
+      "iconPath": "./rs.svg"
+    },
+    "go": {
+      "iconPath": "./go.svg"
+    },
+    "html": {
+      "iconPath": "./html.svg"
+    },
+    "css": {
+      "iconPath": "./css.svg"
+    },
+    "json": {
+      "iconPath": "./json.svg"
+    },
+    "image": {
+      "iconPath": "./image.svg"
+    },
+    "zip": {
+      "iconPath": "./zip.svg"
+    },
+    "config": {
+      "iconPath": "./config.svg"
+    },
+    "shell": {
+      "iconPath": "./shell.svg"
+    }
+  },
+  "file": "file",
+  "folder": "folder",
+  "folderExpanded": "folder-open",
+  "rootFolder": "computer",
+  "rootFolderExpanded": "computer",
+  "fileExtensions": {
+    "js": "js",
+    "cjs": "js",
+    "mjs": "js",
+    "jsx": "js",
+    "ts": "ts",
+    "tsx": "ts",
+    "mts": "ts",
+    "cts": "ts",
+    "py": "py",
+    "pyw": "py",
+    "ipynb": "py",
+    "c": "c",
+    "h": "c",
+    "cpp": "c",
+    "hpp": "c",
+    "cc": "c",
+    "cs": "c",
+    "java": "c",
+    "md": "md",
+    "mdx": "md",
+    "vue": "vue",
+    "rs": "rs",
+    "go": "go",
+    "html": "html",
+    "htm": "html",
+    "xml": "html",
+    "svg": "html",
+    "css": "css",
+    "scss": "css",
+    "sass": "css",
+    "less": "css",
+    "json": "json",
+    "jsonc": "json",
+    "png": "image",
+    "jpg": "image",
+    "jpeg": "image",
+    "gif": "image",
+    "bmp": "image",
+    "ico": "image",
+    "webp": "image",
+    "zip": "zip",
+    "tar": "zip",
+    "gz": "zip",
+    "7z": "zip",
+    "rar": "zip",
+    "vsix": "zip",
+    "jar": "zip",
+    "yml": "config",
+    "yaml": "config",
+    "toml": "config",
+    "ini": "config",
+    "cfg": "config",
+    "conf": "config",
+    "env": "config",
+    "lock": "config",
+    "sh": "shell",
+    "bash": "shell",
+    "zsh": "shell",
+    "bat": "shell",
+    "cmd": "shell",
+    "ps1": "shell",
+    "exe": "shell",
+    "txt": "text",
+    "log": "text",
+    "csv": "text",
+    "pdf": "text",
+    "doc": "text",
+    "docx": "text"
+  },
+  "fileNames": {
+    ".gitignore": "config",
+    ".vscodeignore": "config",
+    "dockerfile": "config",
+    "makefile": "config"
+  },
+  "languageIds": {
+    "javascript": "js",
+    "javascriptreact": "js",
+    "typescript": "ts",
+    "typescriptreact": "ts",
+    "python": "py",
+    "c": "c",
+    "cpp": "c",
+    "csharp": "c",
+    "java": "c",
+    "markdown": "md",
+    "vue": "vue",
+    "rust": "rs",
+    "go": "go",
+    "html": "html",
+    "xml": "html",
+    "css": "css",
+    "scss": "css",
+    "less": "css",
+    "json": "json",
+    "jsonc": "json",
+    "yaml": "config",
+    "toml": "config",
+    "ini": "config",
+    "properties": "config",
+    "dotenv": "config",
+    "shellscript": "shell",
+    "bat": "shell",
+    "powershell": "shell",
+    "plaintext": "text",
+    "log": "text"
+  }
+}

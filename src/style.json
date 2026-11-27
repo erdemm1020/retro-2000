@@ -1,0 +1,153 @@
+{
+  "&, & .monaco-hover, & .monaco-menu, & .quick-input-widget, & .monaco-dialog-box, & input, & button, & select, & textarea:not(.inputarea):not(.xterm-helper-textarea)": {
+    "font-family": "Tahoma, 'DejaVu Sans Condensed', 'DejaVu Sans', Verdana, sans-serif !important"
+  },
+  "& *:not([type=\"radio\"]), & *::before, & *::after": {
+    "border-radius": "0 !important"
+  },
+  "& .part.titlebar": {
+    "background": "linear-gradient(to right, #0a246a, #a6caf0) !important"
+  },
+  "& .part.titlebar.inactive": {
+    "background": "linear-gradient(to right, #808080, #c0c0c0) !important"
+  },
+  "& .part.titlebar .window-title": {
+    "font-weight": "bold"
+  },
+  "& .part.sidebar > .composite.title, & .part.auxiliarybar > .composite.title .title-label": {
+    "background": "linear-gradient(to right, #0a246a, #a6caf0) !important"
+  },
+  "& .part.sidebar > .composite.title *, & .part.auxiliarybar > .composite.title .title-label *": {
+    "color": "#ffffff !important"
+  },
+  "& .part.sidebar > .composite.title .action-label": {
+    "background-color": "#d4d0c8 !important",
+    "color": "#000000 !important",
+    "box-shadow": "inset -1px -1px 0 #404040, inset 1px 1px 0 #ffffff, inset -2px -2px 0 #808080, inset 2px 2px 0 #d4d0c8 !important"
+  },
+  "& .quick-input-titlebar, & .monaco-dialog-box .dialog-toolbar-row": {
+    "background": "linear-gradient(to right, #0a246a, #a6caf0) !important",
+    "color": "#ffffff !important"
+  },
+  "& .monaco-button, & .command-center-center": {
+    "box-shadow": "inset -1px -1px 0 #404040, inset 1px 1px 0 #ffffff, inset -2px -2px 0 #808080, inset 2px 2px 0 #d4d0c8 !important",
+    "border": "none !important"
+  },
+  "& .monaco-button:active": {
+    "box-shadow": "inset -1px -1px 0 #ffffff, inset 1px 1px 0 #808080, inset -2px -2px 0 #d4d0c8, inset 2px 2px 0 #404040 !important"
+  },
+  "& .monaco-button:focus": {
+    "outline": "1px dotted #000 !important",
+    "outline-offset": "-5px !important"
+  },
+  "& .monaco-inputbox, & .monaco-select-box, & .monaco-custom-toggle.monaco-checkbox, & .suggest-input-container": {
+    "box-shadow": "inset -1px -1px 0 #ffffff, inset 1px 1px 0 #808080, inset -2px -2px 0 #d4d0c8, inset 2px 2px 0 #404040 !important",
+    "border": "none !important"
+  },
+  "& .monaco-inputbox, & .suggest-input-container": {
+    "padding": "2px"
+  },
+  "& .monaco-menu-container > .monaco-scrollable-element, & .context-view .monaco-menu, & .quick-input-widget, & .editor-widget.find-widget, & .suggest-widget, & .notification-toast, & .monaco-dialog-box": {
+    "box-shadow": "inset -1px -1px 0 #404040, inset 1px 1px 0 #d4d0c8, inset -2px -2px 0 #808080, inset 2px 2px 0 #ffffff !important",
+    "border": "none !important",
+    "padding": "3px"
+  },
+  "& .monaco-hover": {
+    "background": "#ffffe1 !important",
+    "border": "1px solid #000 !important",
+    "box-shadow": "2px 2px 2px #00000060 !important"
+  },
+  "& .monaco-menu .action-item.focused > .action-menu-item": {
+    "background": "#0a246a !important",
+    "color": "#ffffff !important"
+  },
+  "& .monaco-menu .action-item.focused > .action-menu-item *": {
+    "color": "#ffffff !important"
+  },
+  "& .monaco-menu .action-label.separator": {
+    "border-bottom": "1px solid #ffffff !important",
+    "box-shadow": "0 -1px 0 #808080 !important"
+  },
+  "& .tabs-container > .tab": {
+    "box-shadow": "inset -1px 0 0 #404040, inset 1px 1px 0 #ffffff, inset -2px 0 0 #808080 !important",
+    "border": "none !important"
+  },
+  "& .tabs-container > .tab.active .label-name": {
+    "font-weight": "bold"
+  },
+  "& .part.statusbar .statusbar-item": {
+    "box-shadow": "inset -1px -1px 0 #ffffff, inset 1px 1px 0 #808080 !important",
+    "margin": "2px 1px"
+  },
+  "& .part.statusbar .statusbar-item > a": {
+    "line-height": "18px"
+  },
+  "& .pane-header, & .part > .title, & .part.activitybar, & .part.panel": {
+    "box-shadow": "inset -1px -1px 0 #808080, inset 1px 1px 0 #ffffff !important"
+  },
+  "& .monaco-action-bar .action-item:not(.disabled) > .action-label.codicon:hover": {
+    "box-shadow": "inset -1px -1px 0 #808080, inset 1px 1px 0 #ffffff !important"
+  },
+  "& .part.activitybar .action-item.checked": {
+    "box-shadow": "inset -1px -1px 0 #ffffff, inset 1px 1px 0 #808080 !important"
+  },
+  "& .part.editor .editor-instance": {
+    "box-shadow": "inset -1px -1px 0 #ffffff, inset 1px 1px 0 #808080, inset -2px -2px 0 #d4d0c8, inset 2px 2px 0 #404040 !important"
+  },
+  "& .monaco-progress-container, & .monaco-progress-container .progress-bit": {
+    "height": "6px !important"
+  },
+  "& .monaco-progress-container .progress-bit": {
+    "background": "repeating-linear-gradient(to right, #0a246a 0 6px, transparent 6px 8px) !important"
+  },
+  "& .monaco-scrollable-element > .scrollbar": {
+    "background": "repeating-conic-gradient(#ffffff 0 25%, #d4d0c8 0 50%) 0 0 / 2px 2px !important"
+  },
+  "& .monaco-scrollable-element > .scrollbar > .slider": {
+    "background": "#d4d0c8 !important",
+    "box-shadow": "inset -1px -1px 0 #404040, inset 1px 1px 0 #ffffff, inset -2px -2px 0 #808080, inset 2px 2px 0 #d4d0c8 !important"
+  },
+  "& .monaco-scrollable-element > .scrollbar > .arrow-background": {
+    "background": "#d4d0c8 !important",
+    "box-shadow": "inset -1px -1px 0 #404040, inset 1px 1px 0 #ffffff, inset -2px -2px 0 #808080, inset 2px 2px 0 #d4d0c8 !important"
+  },
+  "& .monaco-scrollable-element > .scrollbar > .scra::before": {
+    "content": "\"\" !important",
+    "display": "block",
+    "width": "8px",
+    "height": "8px"
+  },
+  "& .monaco-scrollable-element > .scrollbar > .scra": {
+    "width": "8px !important",
+    "height": "8px !important"
+  },
+  "& .part.editor .editor-group-container.empty": {
+    "background-color": "#3a6ea5 !important"
+  },
+  "& .editor-group-watermark .letterpress": {
+    "background-image": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20320%20200%22%3E%3Cg%20shape-rendering%3D%22crispEdges%22%3E%3Cpath%20fill%3D%22%23000%22%20d%3D%22M112%2014h96v74h-96z%22/%3E%3Cpath%20fill%3D%22%23d4d0c8%22%20d%3D%22M114%2016h92v70h-92z%22/%3E%3Cpath%20fill%3D%22%230a246a%22%20d%3D%22M122%2024h76v52h-76z%22/%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M130%2034h4v4h4v4h4v4h-4v4h-4v4h-4v-4h4v-4h4v-4h-4v-4h-4z%22/%3E%3Cpath%20fill%3D%22%23ffd23d%22%20d%3D%22M148%2058h24v4h-24z%22/%3E%3C/g%3E%3Cg%20shape-rendering%3D%22crispEdges%22%3E%3Cpath%20fill%3D%22%23808080%22%20d%3D%22M148%2088h24v10h-24z%22/%3E%3Cpath%20fill%3D%22%23d4d0c8%22%20d%3D%22M118%2098h84v10h-84z%22/%3E%3Cpath%20fill%3D%22%23404040%22%20d%3D%22M118%20108h84v2h-84z%22/%3E%3C/g%3E%3Ctext%20x%3D%22160%22%20y%3D%22154%22%20text-anchor%3D%22middle%22%20font-family%3D%22Tahoma%2Csans-serif%22%20font-size%3D%2236%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3ER%C3%A9tro%202000%3C/text%3E%3Ctext%20x%3D%22160%22%20y%3D%22180%22%20text-anchor%3D%22middle%22%20font-family%3D%22Tahoma%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23d4d0c8%22%3EProfessionnel%3C/text%3E%3C/svg%3E\") !important",
+    "width": "100% !important",
+    "opacity": "1 !important"
+  },
+  "& .editor-group-watermark, & .editor-group-watermark *": {
+    "color": "#ffffff !important"
+  },
+  "& .editor-group-watermark .monaco-keybinding-key": {
+    "color": "#000000 !important"
+  },
+  "& .terminal-initial-hint, & .terminal-initial-hint a, & .terminal-initial-hint span": {
+    "color": "#c0c0c0 !important"
+  },
+  "& .monaco-scrollable-element > .scrollbar > .scra.codicon-scrollbar-button-up::before, & .monaco-scrollable-element > .scrollbar > .scra.codicon-triangle-up::before": {
+    "background": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%228%22%20height%3D%228%22%20shape-rendering%3D%22crispEdges%22%3E%3Cpath%20d%3D%22M3%202h1v1h1v1h1v1h1v1H0V5h1V4h1V3h1z%22%20fill%3D%22black%22/%3E%3C/svg%3E\") center no-repeat !important"
+  },
+  "& .monaco-scrollable-element > .scrollbar > .scra.codicon-scrollbar-button-down::before, & .monaco-scrollable-element > .scrollbar > .scra.codicon-triangle-down::before": {
+    "background": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%228%22%20height%3D%228%22%20shape-rendering%3D%22crispEdges%22%3E%3Cpath%20d%3D%22M0%202h7v1H6v1H5v1H4v1H3V5H2V4H1V3H0z%22%20fill%3D%22black%22/%3E%3C/svg%3E\") center no-repeat !important"
+  },
+  "& .monaco-scrollable-element > .scrollbar > .scra.codicon-scrollbar-button-left::before, & .monaco-scrollable-element > .scrollbar > .scra.codicon-triangle-left::before": {
+    "background": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%228%22%20height%3D%228%22%20shape-rendering%3D%22crispEdges%22%3E%3Cpath%20d%3D%22M5%200v7H4V6H3V5H2V4H1V3h1V2h1V1h1V0z%22%20fill%3D%22black%22/%3E%3C/svg%3E\") center no-repeat !important"
+  },
+  "& .monaco-scrollable-element > .scrollbar > .scra.codicon-scrollbar-button-right::before, & .monaco-scrollable-element > .scrollbar > .scra.codicon-triangle-right::before": {
+    "background": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%228%22%20height%3D%228%22%20shape-rendering%3D%22crispEdges%22%3E%3Cpath%20d%3D%22M2%200h1v1h1v1h1v1h1v1H5v1H4v1H3v1H2z%22%20fill%3D%22black%22/%3E%3C/svg%3E\") center no-repeat !important"
+  }
+}

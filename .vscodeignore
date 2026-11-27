@@ -1,0 +1,11 @@
+.vscode/**
+.github/**
+scripts/**
+test/**
+docs/**
+.gitignore
+**/.DS_Store
+**/__pycache__/**
+*.vsix
+*.backup.json
+images/**

@@ -1,0 +1,6 @@
+{
+  "description": "Style bureau des années 2000 : thème clair, icônes en pixels, sons et reliefs 3D en option.",
+  "command.enable": "Activer l'habillage classique (reliefs 3D)",
+  "command.disable": "Désactiver l'habillage classique (restaurer mes réglages)",
+  "setting.sounds": "Jouer des sons au démarrage et à la fin des tâches (seulement avec le thème de couleurs Retro 2000)."
+}

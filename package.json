@@ -1,0 +1,94 @@
+{
+  "name": "retro-2000",
+  "displayName": "Retro 2000",
+  "description": "%description%",
+  "version": "1.0.0",
+  "publisher": "erdem",
+  "author": {
+    "name": "erdem"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0a246a",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.89.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "retro",
+    "classic",
+    "light theme",
+    "icon theme",
+    "2000s",
+    "pixel",
+    "nostalgia"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Retro 2000",
+        "uiTheme": "vs",
+        "path": "./themes/retro-2000-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "retro-2000-icons",
+        "label": "Retro 2000",
+        "path": "./icons/retro-2000-icon-theme.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "retro2000.enable",
+        "title": "%command.enable%",
+        "category": "Retro 2000"
+      },
+      {
+        "command": "retro2000.disable",
+        "title": "%command.disable%",
+        "category": "Retro 2000"
+      }
+    ],
+    "configuration": {
+      "title": "Retro 2000",
+      "properties": {
+        "retro2000.sounds": {
+          "type": "boolean",
+          "default": false,
+          "scope": "application",
+          "description": "%setting.sounds%"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "package": "npx @vscode/vsce package"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/erdemm1020/retro-2000.git"
+  },
+  "bugs": {
+    "url": "https://github.com/erdemm1020/retro-2000/issues"
+  }
+}
